@@ -24,6 +24,6 @@
 
 1. Run `node listing_server_members.js` on your machine or other.
 
-2. Send message `!member_list` on Discord Server.
+2. Send message `!member_list` on Discord Server (Any channel is fine as long as the bot can be referenced.).
 
 3. You can get Menber List on your console.
